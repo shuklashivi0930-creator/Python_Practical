@@ -1,2 +1,2 @@
-print("Hello World!")
+print("Hello from main branch!")
 print("My first GitHub practical")
